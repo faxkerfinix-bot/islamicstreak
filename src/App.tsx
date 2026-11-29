@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { BookOpen, CalendarDays, Check, ChevronRight, CircleDollarSign, Clock3, Download, Heart, Home, ListMusic, Menu, Moon, QrCode, Settings, ShieldCheck, Wallet, X } from "lucide-react";
+import { BookOpen, CalendarDays, Check, ChevronRight, CircleDollarSign, Clock3, Download, Heart, Home, ListMusic, Menu, QrCode, Settings, ShieldCheck, Wallet, X } from "lucide-react";
 import { readStore, writeStore } from "./lib/storage";
 import { dailyProgress, netBalance, PRAYERS, safeHttpUrl, type PrayerLog, type Transaction } from "./lib/domain";
 
